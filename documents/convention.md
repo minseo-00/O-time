@@ -144,8 +144,8 @@ src/main/resources
 | test | 테스트 추가 |
 | chore | 빌드 과정 또는 보조 기능(문서 생성기능 등) 수정 |
 - 예시:
-    - **`feat(auth): add OAuth login with Google`**
-    - **`fix(user): handle null profile image`**
+    - **`feat(auth): 로그인 기능`**
+    - **`fix(user): 회원가입 인증 실패 에러 해결`**
 - Gitmoji 선택적 허용 (ex. ✨ feat, 🐛 fix)
 
 ## Pull Request(PR)
